@@ -1,0 +1,63 @@
+{
+  "actions": [],
+  "diff": {
+    "package": "libqb",
+    "package_fields": {
+      "epoch": {
+        "changed": false,
+        "new": null,
+        "old": null
+      },
+      "evr": {
+        "changed": false,
+        "new": "2.0.9-1",
+        "old": "2.0.9-1"
+      },
+      "name": {
+        "changed": false,
+        "new": "libqb",
+        "old": "libqb"
+      },
+      "release": {
+        "changed": false,
+        "new": "1",
+        "old": "1"
+      },
+      "version": {
+        "changed": false,
+        "new": "2.0.9",
+        "old": "2.0.9"
+      }
+    },
+    "sources": {
+      "added": [],
+      "changed_same_name": [],
+      "kind_or_index_changed": [],
+      "new_total": 1,
+      "old_total": 1,
+      "removed": [],
+      "unchanged": [
+        "libqb-2.0.9.tar.xz"
+      ]
+    },
+    "spec": {
+      "changed_vs_dst": false,
+      "changed_vs_lock": false,
+      "dst_sha256": "3ed4e3c34ad9730c2455d5b0b470e9a76904a10020751d98ac86d2aa2bb5df49",
+      "exists_in_core": true,
+      "new_sha256": "3ed4e3c34ad9730c2455d5b0b470e9a76904a10020751d98ac86d2aa2bb5df49",
+      "old_lock_sha256": "3ed4e3c34ad9730c2455d5b0b470e9a76904a10020751d98ac86d2aa2bb5df49"
+    },
+    "spec_file": "libqb.spec",
+    "status": "existing"
+  },
+  "dry_run": false,
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "mode": "update",
+  "package": "libqb",
+  "run_id": "20260427T175349Z"
+}

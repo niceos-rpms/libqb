@@ -1,0 +1,114 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:clusterlabs:libqb:*:*:*:*:*:*:*:*",
+      "reason": "github ClusterLabs/libqb"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libqb:libqb:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "autoconf",
+      "automake",
+      "check-devel",
+      "doxygen",
+      "gcc",
+      "git",
+      "libtool",
+      "libxml2-devel",
+      "make",
+      "pkgconfig(glib-2.0)"
+    ],
+    "Requires": [
+      "libqb(x86-64) = 2.0.9-1",
+      "pkgconfig"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libqb@2.0.9-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "d01f929bdf877b03bbb6999fef4e27c55430717b9d84df16ceedde6ff6a10703",
+  "metadata_format": 2,
+  "package_dir": "libqb",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libqb.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libqb-2.0.9.tar.xz",
+        "gost12": "d05748dd57e62061875dfacf234550f3ead186a7070e3931a338cf6aeb6b49ab",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libqb-2.0.9.tar.xz",
+        "remote_url": "https://github.com/ClusterLabs/libqb/releases/download/v2.0.9/libqb-2.0.9.tar.xz",
+        "sha256": "61a83753199c86a47a69f615778e81b56ac0a58d07751230444e76500b6b210b",
+        "size": 528000,
+        "token": "https://github.com/ClusterLabs/libqb/releases/download/v2.0.9/libqb-2.0.9.tar.xz",
+        "wanted": "libqb-2.0.9.tar.xz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.0.9-1",
+    "gost12": "0942d8a1cde66fb624f45e3bc0519a1d0714fa8764145d8e005539c7ab44db15",
+    "license": "LGPL-2.1-or-later",
+    "name_tag": "libqb",
+    "preprocessed_sha256": "f67f67ccdd4126e06b9cd5b7671cf5458b4afc91572be2d864b331a387dcc4df",
+    "release": "1",
+    "sha256": "3ed4e3c34ad9730c2455d5b0b470e9a76904a10020751d98ac86d2aa2bb5df49",
+    "summary": "High-performance IPC, logging and tracing library",
+    "url": "https://github.com/ClusterLabs/libqb",
+    "version": "2.0.9"
+  },
+  "upstream_hints": {
+    "github": [
+      "ClusterLabs/libqb"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ClusterLabs/libqb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libqb",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libqb"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.0.9-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3ed4e3c34ad9730c2455d5b0b470e9a76904a10020751d98ac86d2aa2bb5df49"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d01f929bdf877b03bbb6999fef4e27c55430717b9d84df16ceedde6ff6a10703"
+        }
+      ],
+      "purl": "pkg:rpm/libqb@2.0.9-1",
+      "type": "library",
+      "version": "2.0.9-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "61a83753199c86a47a69f615778e81b56ac0a58d07751230444e76500b6b210b"
+        }
+      ],
+      "name": "libqb-2.0.9.tar.xz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/ClusterLabs/libqb/releases/download/v2.0.9/libqb-2.0.9.tar.xz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libqb-2.0.9.tar.xz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/ClusterLabs/libqb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "name": "libqb",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libqb"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.0.9-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "3ed4e3c34ad9730c2455d5b0b470e9a76904a10020751d98ac86d2aa2bb5df49"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d01f929bdf877b03bbb6999fef4e27c55430717b9d84df16ceedde6ff6a10703"
+        }
+      ],
+      "purl": "pkg:rpm/libqb@2.0.9-1",
+      "type": "library",
+      "version": "2.0.9-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
