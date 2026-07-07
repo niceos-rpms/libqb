@@ -1,7 +1,7 @@
 %bcond_with check
 
 Name:           libqb
-Version:        2.0.9
+Version:        2.0.10
 Release:        1%{?dist}
 
 Summary:        High-performance IPC, logging and tracing library
@@ -106,5 +106,10 @@ rm -rf %{buildroot}%{_docdir}/*
 %{_mandir}/man1/doxygen2man.1*
 
 %changelog
+* Tue Jul 07 2026 NiceOS Team <support@niceos.ru> - 2.0.10-1
+- EN: Update to upstream version 2.0.10.
+- RU: Обновление до upstream-версии 2.0.10.
+
+
 * Mon Jan 12 2026 NiceOS Team <niceos@ncsgp.ru> - 2.0.9-1
 - Initial build for NiceOS (Первая сборка для НАЙС.ОС)
