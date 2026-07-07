@@ -23,7 +23,7 @@
     "dir": "libqb",
     "dir_policy": "spec-basename",
     "epoch": null,
-    "evr": "2.0.9-1",
+    "evr": "2.0.10-1",
     "name": "libqb",
     "release": "1",
     "version": "2.0.9"
