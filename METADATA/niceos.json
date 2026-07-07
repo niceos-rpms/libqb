@@ -25,7 +25,7 @@
       "pkgconfig(glib-2.0)"
     ],
     "Requires": [
-      "libqb(x86-64) = 2.0.9-1",
+      "libqb(x86-64) = 2.0.10-1",
       "pkgconfig"
     ]
   },
@@ -35,7 +35,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/libqb@2.0.9-1"
+    "purl_rpm": "pkg:rpm/libqb@2.0.10-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -45,13 +45,13 @@
     }
   },
   "last_diff_summary": {
-    "has_changes": false,
-    "sources_added": 0,
+    "has_changes": true,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
-    "spec_changed": false
+    "sources_removed": 1,
+    "spec_changed": true
   },
-  "lock_sha256": "d01f929bdf877b03bbb6999fef4e27c55430717b9d84df16ceedde6ff6a10703",
+  "lock_sha256": "255e85064fb433febd6b7a50662dac8af2e1154a68e264718cab332bd61f44cd",
   "metadata_format": 2,
   "package_dir": "libqb",
   "package_dir_policy": "spec-basename",
@@ -73,16 +73,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "libqb-2.0.9.tar.xz",
-        "gost12": "d05748dd57e62061875dfacf234550f3ead186a7070e3931a338cf6aeb6b49ab",
+        "dst_name": "libqb-2.0.10.tar.xz",
+        "gost12": "4ce326690f43c2c7953e7eac3f710eefa2df697e99e0501a610d7b41e30c12f5",
         "index": 0,
         "kind": "Source",
-        "pool_path": "libqb-2.0.9.tar.xz",
-        "remote_url": "https://github.com/ClusterLabs/libqb/releases/download/v2.0.9/libqb-2.0.9.tar.xz",
-        "sha256": "61a83753199c86a47a69f615778e81b56ac0a58d07751230444e76500b6b210b",
-        "size": 528000,
-        "token": "https://github.com/ClusterLabs/libqb/releases/download/v2.0.9/libqb-2.0.9.tar.xz",
-        "wanted": "libqb-2.0.9.tar.xz"
+        "pool_path": "libqb-2.0.10.tar.xz",
+        "remote_url": "https://github.com/ClusterLabs/libqb/releases/download/v2.0.10/libqb-2.0.10.tar.xz",
+        "sha256": "326a69fb5b2ee4479f0db4f98d10d670ad0798b5ded8c4cfd585b765fd8941e8",
+        "size": 530376,
+        "token": "https://github.com/ClusterLabs/libqb/releases/download/v2.0.10/libqb-2.0.10.tar.xz",
+        "wanted": "libqb-2.0.10.tar.xz"
       }
     ],
     "patches_total": 0,
@@ -91,16 +91,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "2.0.9-1",
-    "gost12": "0942d8a1cde66fb624f45e3bc0519a1d0714fa8764145d8e005539c7ab44db15",
+    "evr": "2.0.10-1",
+    "gost12": "561a2ed1de8158b3a6f005a8cda419648a3a14d285effc56fa1b61d2ae473d06",
     "license": "LGPL-2.1-or-later",
     "name_tag": "libqb",
-    "preprocessed_sha256": "f67f67ccdd4126e06b9cd5b7671cf5458b4afc91572be2d864b331a387dcc4df",
+    "preprocessed_sha256": "78b9c557ac2dfdcf6d798aa554b159294eabc7eded1db8c2f1d9c32028229cb4",
     "release": "1",
-    "sha256": "3ed4e3c34ad9730c2455d5b0b470e9a76904a10020751d98ac86d2aa2bb5df49",
+    "sha256": "ee0790a4e5ad321f253ed334bdb2ef00dae78884942f1378bc3319ade9ba1e81",
     "summary": "High-performance IPC, logging and tracing library",
     "url": "https://github.com/ClusterLabs/libqb",
-    "version": "2.0.9"
+    "version": "2.0.10"
   },
   "upstream_hints": {
     "github": [
